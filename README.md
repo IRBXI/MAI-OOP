@@ -1,6 +1,7 @@
 # MAI-OOP-1
 
 Вариант - 14
+
 [Документ со всеми вариантами](https://github.com/DVDemon/mai_oop_examples_public/blob/main/homeworks/2025_%D0%9B%D0%A0_%D0%9E%D0%9E%D0%9F_1.pdf)
 
 ## Структура проекта
